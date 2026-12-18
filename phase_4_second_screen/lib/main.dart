@@ -3,7 +3,7 @@
 // the input and returns a new goal (Navigator.pop). The first screen waits
 // for it with await and adds it to the list.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const StudyPlannerApp());
 

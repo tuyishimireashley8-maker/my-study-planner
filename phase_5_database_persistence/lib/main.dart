@@ -3,7 +3,7 @@
 // survive closing and reopening the app. This file contains only UI and
 // screen logic; it never writes SQL.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'database_helper.dart';
 

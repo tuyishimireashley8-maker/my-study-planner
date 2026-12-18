@@ -2,7 +2,7 @@
 // Adds a live summary row (total hours, completed, remaining) built from
 // the goal list with fold() and where(), shown with ONE reusable widget.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const StudyPlannerApp());
 

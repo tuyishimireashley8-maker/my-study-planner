@@ -12,6 +12,7 @@ dependencies:
   cupertino_icons: ^1.0.6
   sqflite: ^2.3.0
   path: ^1.8.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:

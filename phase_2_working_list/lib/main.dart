@@ -2,7 +2,7 @@
 // Goals live in a List of Maps (subject, hours, done).
 // The UI is rebuilt from that list; every change goes through setState().
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const StudyPlannerApp());
 
